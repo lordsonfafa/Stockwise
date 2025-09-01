@@ -3,11 +3,7 @@ import { NavigationContainer } from "@react-navigation/native";
 
 const TabNavigator = () => {
   const Stack = createStackNavigator();
-  return (
-    <NavigationContainer>
-      <Stack.Navigator></Stack.Navigator>
-    </NavigationContainer>
-  );
+  return <Stack.Navigator></Stack.Navigator>;
 };
 
 export default TabNavigator;

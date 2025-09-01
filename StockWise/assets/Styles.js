@@ -19,6 +19,13 @@ const Styles = StyleSheet.create({
     fontWeight: "light",
     color: "#a2a1a8",
   },
+  //style for screen
+  screen: {
+    backgroundColor: "#ccfccf",
+    justifyContent: "center",
+    alignItems: "center",
+    flex: 1,
+  },
 });
 
 export default Styles;

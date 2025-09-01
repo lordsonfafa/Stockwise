@@ -9,8 +9,8 @@ const App = () => {
   return (
     <NavigationContainer>
       <Stack.Navigator>
-        <MainStack />
-        <TabNavigator />
+        <Stack.Screen name="MainStack" component={MainStack} />
+        <Stack.Screen name="TabNavigator" component={TabNavigator} />
       </Stack.Navigator>
     </NavigationContainer>
   );

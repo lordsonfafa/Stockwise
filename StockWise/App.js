@@ -8,7 +8,7 @@ const App = () => {
   const Stack = createStackNavigator();
   return (
     <NavigationContainer>
-      <Stack.Navigator>
+      <Stack.Navigator screenOptions={{ headerShown: false }}>
         <Stack.Screen name="MainStack" component={MainStack} />
         <Stack.Screen name="TabNavigator" component={TabNavigator} />
       </Stack.Navigator>
